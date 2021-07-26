@@ -14,5 +14,5 @@
       } ...
     ]
   }
-. 
+Schema will be changed with new features 
 '''
