@@ -1,5 +1,5 @@
 '''
- 
+Json schema: 
 {  "Orientation": bool,
   "Index rows":  [ [ int .. ] ] #list of lists of ints. Each list is set of index rows
   "columns types { int:string }  # index:python type name ("date", "int","float", "skip" for skipping columns) }
