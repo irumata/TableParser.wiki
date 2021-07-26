@@ -1,3 +1,4 @@
+'''
 {
   "Orientation": bool,
   "Index rows":  [ [ int .. ] ] #list of lists of ints. Each list is set of index rows
@@ -13,7 +14,7 @@
     } ...
   ]
 }
-
+'''
 
 
  list of lists ,
