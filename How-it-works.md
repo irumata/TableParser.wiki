@@ -17,6 +17,9 @@ System detects column type as type of more than 50% of cells
 
 4. Mistake fix
 System tries to fix common handmade mistake. System iteratively applies different mistake fixer and collect theirs fix to suggest to user. 
+
+5. Apply data changes to data in order to got pandas dataframe
+
  
 
 
