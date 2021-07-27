@@ -6,7 +6,7 @@ Algorithm description.
 1. Orientation recognition.
 In order to recognize orientation we use two points
 a) longest side (horizontal or vertical)
-b) Possible index row or index columns. Index is increasing number 1,2,3,4 or increasing dates
+b) Possible index row or index columns. Index is increasing number (0),1,2,3,4 or increasing dates
 
 2. Column names recognition
 Heading columns - we define these columns as orthogonal to main direction row/column, which contain text values, which differ with other values in column.
