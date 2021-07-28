@@ -5,9 +5,9 @@ Algorithm description.
 
 1. Orientation recognition.
 In order to recognize orientation we use two points
-* a) longest side (horizontal or vertical)
-* b) Possible index row or index columns. Index is increasing number (0),1,2,3,4 or increasing dates.
-* c) On right oriention after types recognition we expect to got less errrors on parsing to column type.
+* Longest side (horizontal or vertical)
+* Possible index row or index columns. Index is increasing number (0),1,2,3,4 or increasing dates.
+* On right oriention after types recognition we expect to got less errrors on parsing to column type.
 
    If recognized oriention is horizontal, than we rotate table to 90 degrees in order to got vertical table.
 
