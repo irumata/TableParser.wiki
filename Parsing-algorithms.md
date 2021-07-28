@@ -9,7 +9,7 @@ In order to recognize orientation we use two points
 * Possible index row or index columns. Index is increasing number (0),1,2,3,4 or increasing dates.
 * On right oriention after types recognition we expect to got less errrors on parsing to column type.
 
-   If recognized oriention is horizontal, than we rotate table to 90 degrees in order to got vertical table.
+If recognized oriention is horizontal, than we rotate table to 90 degrees in order to got vertical table.
 
 
 2. Column names recognition
