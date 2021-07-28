@@ -7,6 +7,8 @@ Algorithm description.
 In order to recognize orientation we use two points
 a) longest side (horizontal or vertical)
 b) Possible index row or index columns. Index is increasing number (0),1,2,3,4 or increasing dates
+If recognized oriention is horizontal, than we rotate table to 90 degrees in order to got vertical table.
+
 
 2. Column names recognition
 Heading columns - we define these columns as orthogonal to main direction row/column, which contain text values, which differ with other values in column.
