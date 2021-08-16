@@ -10,7 +10,6 @@
          "old value":object,
          "probability":float,
          "user approve":bool,
-         "comment":bool    
       } ...
     ]
   }
